@@ -24,8 +24,8 @@ jobs:
       - name: Test
         run: pnpm vitest run
 
-  test:
-    name: Test
+  test-action:
+    name: Test action
     runs-on: ${{ matrix.os }}
     strategy:
       fail-fast: false
