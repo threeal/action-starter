@@ -24,7 +24,7 @@ lefthook install
 
 Replace or extend the template files to fit your project:
 
-- **`.github/workflows/ci.yaml`** — Update or replace the `test` job with jobs that test your action as needed.
+- **`.github/workflows/check.yaml`** — Update or replace the `test-action` job with jobs that test your action as needed.
 - **`src/`** — Replace the placeholder action logic and tests with your own code.
 - **`action.yml`** — Update the action's name, description, branding, and inputs/outputs to match what your action does.
 - **`CLAUDE.md`** — Replace with guidance specific to your project.
