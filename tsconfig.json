@@ -1,5 +1,6 @@
 {
   "extends": "@tsconfig/node24",
+  "include": ["*.ts", "src"],
   "compilerOptions": {
     "noEmit": true
   }
