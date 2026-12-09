@@ -27,7 +27,6 @@ Replace or extend the template files to fit your project:
 - **`.github/workflows/check.yaml`** — Update or replace the `test-action` job with jobs that test your action as needed.
 - **`src/`** — Replace the placeholder action logic and tests with your own code.
 - **`action.yml`** — Update the action's name, description, branding, and inputs/outputs to match what your action does.
-- **`CLAUDE.md`** — Replace with guidance specific to your project.
 - **`LICENSE`** — Replace with your preferred license, or keep the [Unlicense](https://unlicense.org/).
 - **`README.md`** — Replace with a description of your project.
 
